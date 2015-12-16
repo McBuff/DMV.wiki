@@ -1,14 +1,9 @@
-The following items will need to be documented in subcategories and or entire sections.
+The following items still need to be thought out, written out or conceptualised.
 
-###Synopsis:
+In no particular order:
 
-###Coding:
-1Deathball
-1Players
-1Arena
-1Boid-Behaviour
-1Player Death
-
-###Graphics:
-
-###Sound:
+### Players
+* Health
+* Knockback
+* Netcode
+* Attacks
