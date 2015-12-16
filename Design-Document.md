@@ -1,9 +1,9 @@
 The following items will need to be documented in subcategories and or entire sections.
 
-#Synopsys:
+##Synopsys:
 
-#Coding Structure:
+##Coding Structure:
 
-#Graphics:
+##Graphics:
 
-#Sound:
+##Sound:
