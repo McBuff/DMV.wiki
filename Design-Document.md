@@ -3,11 +3,11 @@ The following items will need to be documented in subcategories and or entire se
 ###Synopsis:
 
 ###Coding:
-1 Deathball
-1 Players
-1 Arena
-1 Boid-Behaviour
-1 Player Death
+1Deathball
+1Players
+1Arena
+1Boid-Behaviour
+1Player Death
 
 ###Graphics:
 
