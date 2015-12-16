@@ -3,8 +3,10 @@ The following items will need to be documented in subcategories and or entire se
 ###Synopsys:
 
 ###Coding:
-* player characters
-* player characters
+* Deathball
+** Test
+* Players
+
 ###Graphics:
 
 ###Sound:
