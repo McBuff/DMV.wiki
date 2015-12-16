@@ -1,1 +1,1 @@
-If players hit one-another they knock eachother back
+If players hit one-another they knock eachother back for a certain distance.
